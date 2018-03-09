@@ -10,4 +10,10 @@ When run on the console using node.js command prompt output is displayed accordi
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_8/blob/master/Documentation/icp8.PNG)
 
+Similarly on the web output looks like:
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_8/blob/master/Documentation/icp8_3.png)
+
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_8/blob/master/Documentation/icp81.png)
+
 
